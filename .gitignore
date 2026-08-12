@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+video/ut/bilder/
+video/ut/sjekk.png
+video/ut/bildeark.png
+
+# Demo-lisensierte fonter. Disse ligger lokalt for a kunne vurdere dem for
+# kjop, men de kan IKKE distribueres i et offentlig repo: det er nettopp den
+# bruken lisensen forbyr. Ingen av dem brukes i kreativene som publiseres.
+site/assets/fonts/tempting-*.woff2
+site/assets/fonts/vanguard-cf-*.woff2
+site/assets/fonts/gc-epic-pro-*.woff2
+site/assets/fonts/balboa-*.woff2
+site/assets/fonts/DEMO-ONLY-*.txt

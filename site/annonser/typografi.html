@@ -1,0 +1,105 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Orden: typografi-kandidater</title>
+<style>
+/* ---------- Fonter (selvhostet, ingen tredjepart) ---------- */
+@font-face{font-family:'Geist';src:url('../assets/fonts/geist-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:'Zodiak';src:url('../assets/fonts/zodiak-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:'Bevellier';src:url('../assets/fonts/bevellier-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:'Panchang';src:url('../assets/fonts/panchang-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:'Balboa';src:url('../assets/fonts/balboa-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#eceae6;font-family:'Geist',sans-serif;padding:44px 40px 40px}
+.strip{display:flex;gap:34px;align-items:flex-start}
+.col{width:497px}
+.cap{font-size:15px;font-weight:600;color:#141414;margin-bottom:3px;letter-spacing:-.01em}
+.cap b{font-weight:700}
+.cap span{font-weight:450;color:#6d6a65}
+.warn{color:#b4471f;font-weight:600}
+.frame{width:497px;height:621px;overflow:hidden;border-radius:14px;margin-top:11px;
+       box-shadow:0 3px 14px rgba(0,0,0,.14)}
+.scaler{transform:scale(.46);transform-origin:0 0}
+
+/* ---------- Selve annonsen, 1080x1350 ---------- */
+.ad{width:1080px;height:1350px;position:relative;display:flex;flex-direction:column;
+    align-items:center;padding:96px 76px 70px;text-align:center;
+    background:#0071e3;
+    background-image:radial-gradient(120% 92% at 50% 22%,#2181f0 0%,#0071e3 44%,#005cc0 100%)}
+
+.badge{display:inline-flex;align-items:center;gap:11px;
+       background:rgba(255,255,255,.19);border:1px solid rgba(255,255,255,.16);
+       color:#fff;font-family:'Geist',sans-serif;font-weight:600;font-size:29px;
+       letter-spacing:-.012em;padding:15px 30px;border-radius:999px;
+       -webkit-font-smoothing:antialiased}
+.badge::before{content:"";width:11px;height:11px;border-radius:50%;background:#fff;opacity:.95}
+
+.h{color:#fff;margin-top:56px;max-width:930px;-webkit-font-smoothing:antialiased}
+.sub{color:rgba(255,255,255,.80);font-family:'Geist',sans-serif;font-weight:450;
+     font-size:40px;line-height:1.34;letter-spacing:-.017em;margin-top:30px;max-width:790px;
+     -webkit-font-smoothing:antialiased}
+
+.fig{flex:1;width:100%;margin-top:22px;display:flex;align-items:center;justify-content:center;min-height:0}
+.fig img{max-height:100%;max-width:82%;object-fit:contain}
+
+.mark{font-family:'Geist',sans-serif;font-weight:700;font-size:52px;color:#fff;
+      letter-spacing:-.036em;-webkit-font-smoothing:antialiased}
+.mark i{font-style:normal;color:rgba(255,255,255,.5)}
+
+/* Per-paring: bare overskriften bytter font. Etiketten og brodteksten blir
+   staende i Geist, sa parene leser som motsetninger og ikke som to som er enige. */
+.p-zodiak    .h{font-family:'Zodiak',serif;    font-weight:700;font-size:97px; line-height:1.03;letter-spacing:-.028em}
+.p-bevellier .h{font-family:'Bevellier',serif; font-weight:700;font-size:110px;line-height:1.02;letter-spacing:-.02em}
+.p-panchang  .h{font-family:'Panchang',sans-serif;font-weight:700;font-size:80px;line-height:1.09;letter-spacing:-.028em}
+.p-balboa    .h{font-family:'Balboa',sans-serif;font-weight:400;font-size:124px;line-height:.99;letter-spacing:-.005em}
+</style>
+
+<div class="strip">
+  <div class="col">
+    <div class="cap"><b>A. Zodiak</b> <span>+ Geist</span></div>
+    <div class="cap"><span>Redaksjonell serif med vekt. Meningsberettiget.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p-zodiak">
+      <div class="badge">For kreative frilansere</div>
+      <div class="h">Du ble ikke frilanser for å jakte på kvitteringer.</div>
+      <div class="sub">Orden gjør bilagsjobben i bakgrunnen.</div>
+      <div class="fig"><img src="../../figurer/skoeske-1.png" alt=""></div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+
+  <div class="col">
+    <div class="cap"><b>B. Bevellier</b> <span>+ Geist</span></div>
+    <div class="cap"><span>Smal serif. Tåler lange norske setninger.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p-bevellier">
+      <div class="badge">For kreative frilansere</div>
+      <div class="h">Du ble ikke frilanser for å jakte på kvitteringer.</div>
+      <div class="sub">Orden gjør bilagsjobben i bakgrunnen.</div>
+      <div class="fig"><img src="../../figurer/skoeske-1.png" alt=""></div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+
+  <div class="col">
+    <div class="cap"><b>C. Panchang</b> <span>+ Geist</span></div>
+    <div class="cap"><span>Bred, rar geometri. Høyest personlighet.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p-panchang">
+      <div class="badge">For kreative frilansere</div>
+      <div class="h">Du ble ikke frilanser for å jakte på kvitteringer.</div>
+      <div class="sub">Orden gjør bilagsjobben i bakgrunnen.</div>
+      <div class="fig"><img src="../../figurer/skoeske-1.png" alt=""></div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+
+  <div class="col">
+    <div class="cap"><b>D. Balboa</b> <span>+ Geist</span></div>
+    <div class="cap"><span class="warn">Demo-lisens. Kan ikke gå live som betalt annonse.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p-balboa">
+      <div class="badge">For kreative frilansere</div>
+      <div class="h">Du ble ikke frilanser for å jakte på kvitteringer.</div>
+      <div class="sub">Orden gjør bilagsjobben i bakgrunnen.</div>
+      <div class="fig"><img src="../../figurer/skoeske-1.png" alt=""></div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+</div>

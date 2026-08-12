@@ -1,0 +1,107 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Orden: stack-annonser</title>
+<style>
+@font-face{font-family:'Geist';src:url('../assets/fonts/geist-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:'Switzer';src:url('../assets/fonts/switzer-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:'Tempting';src:url('../assets/fonts/tempting-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Bevellier';src:url('../assets/fonts/bevellier-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#eceae6;font-family:'Geist',sans-serif;padding:44px 40px 40px}
+.strip{display:flex;gap:32px;align-items:flex-start}
+.col{width:470px}
+.cap{font-size:15px;font-weight:600;color:#141414;letter-spacing:-.01em}
+.cap span{display:block;font-weight:450;color:#6d6a65;margin-top:1px}
+.frame{width:470px;height:587px;overflow:hidden;border-radius:14px;margin-top:11px;
+       box-shadow:0 3px 14px rgba(0,0,0,.13)}
+.scaler{transform:scale(.435);transform-origin:0 0}
+
+/* ---------- Hvit annonse 1080x1350 ----------
+   Hvit mot de bla annonsene i samme kampanje: settet far to tydelig ulike
+   kort, og feeden slutter a se ut som en eneste lang bla flate. */
+.ad{width:1080px;height:1350px;display:flex;flex-direction:column;justify-content:center;
+    padding:96px 84px;background:#fafafb;text-align:left}
+.names{color:#0a0a0a;-webkit-font-smoothing:antialiased}
+.pay{color:#0071e3;-webkit-font-smoothing:antialiased}
+.sub{color:#6d6a65;font-family:'Geist',sans-serif;font-weight:450;font-size:40px;
+     line-height:1.35;letter-spacing:-.019em;margin-top:38px;max-width:840px;
+     -webkit-font-smoothing:antialiased}
+.mark{font-family:'Geist',sans-serif;font-weight:700;font-size:46px;color:#0a0a0a;
+      letter-spacing:-.036em;margin-top:auto;-webkit-font-smoothing:antialiased}
+.mark i{font-style:normal;color:#0071e3}
+.top{margin-bottom:auto}
+
+/* 1: referansen, Switzer Black */
+.p1 .names,.p1 .pay{font-family:'Switzer',sans-serif;font-weight:900;font-size:96px;
+                    line-height:1.06;letter-spacing:-.043em}
+
+/* 2: lang liste. Navnene faller tilbake i gratt, poenget star alene i svart og blatt */
+.p2 .names{font-family:'Switzer',sans-serif;font-weight:600;font-size:52px;line-height:1.26;
+           letter-spacing:-.028em;color:#9a9792}
+.p2 .pay{font-family:'Switzer',sans-serif;font-weight:900;font-size:104px;line-height:1.04;
+         letter-spacing:-.045em;margin-top:36px;display:block}
+
+/* 3: Tempting-etikett over Switzer-listen */
+.p3 .lbl{font-family:'Tempting',cursive;font-size:82px;color:#0a0a0a;line-height:1;margin-bottom:26px}
+.p3 .names,.p3 .pay{font-family:'Switzer',sans-serif;font-weight:900;font-size:88px;
+                    line-height:1.07;letter-spacing:-.043em}
+
+/* 4: Bevellier, serif-varianten */
+.p4 .names,.p4 .pay{font-family:'Bevellier',serif;font-weight:700;font-size:108px;
+                    line-height:1.03;letter-spacing:-.022em}
+</style>
+
+<div class="strip">
+  <div class="col">
+    <div class="cap">1. Switzer Black<span>Referansen, oversatt. Fem navn, hardt kutt.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p1">
+      <div class="top"></div>
+      <div class="names">Adobe. Figma.<br>Canva. Notion.<br>ChatGPT.<br><span class="pay">Hver kvittering, arkivert.</span></div>
+      <div class="sub">Orden henter kvitteringene fra hele verktøykassa di, automatisk.</div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+
+  <div class="col">
+    <div class="cap">2. Den lange lista<span>Navnene faller tilbake. Poenget står alene.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p2">
+      <div class="top"></div>
+      <div class="names">Adobe. Figma. Canva. Notion. ChatGPT.<br>Framer. Webflow. Dropbox. Miro. Slack.<br>Vimeo. Midjourney. Epidemic Sound.<br>Loom. Squarespace. Mailchimp. Frame.io.</div>
+      <span class="pay">Alle sammen, hentet.</span>
+      <div class="sub">Sytten leverandører. Sytten innlogginger. Null av dem er dine å huske.</div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+
+  <div class="col">
+    <div class="cap">3. Tempting + Switzer<span>Skriptet gir varme før lista slår.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p3">
+      <div class="top"></div>
+      <div class="lbl">hele verktøykassa</div>
+      <div class="names">Adobe. Figma.<br>Canva. Notion.<br>ChatGPT.<br><span class="pay">Hvert bilag, på plass.</span></div>
+      <div class="sub">Orden logger inn hos hver enkelt og henter kvitteringen for deg.</div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+
+  <div class="col">
+    <div class="cap">4. Bevellier<span>Serif-varianten. Varmere, mer redaksjonell.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p4">
+      <div class="top"></div>
+      <div class="names">Adobe. Figma.<br>Canva. Notion.<br>ChatGPT.<br><span class="pay">Hver kvittering, arkivert.</span></div>
+      <div class="sub">Orden henter kvitteringene fra hele verktøykassa di, automatisk.</div>
+      <div class="mark">Orden<i>.</i></div>
+    </div></div></div>
+  </div>
+
+  <div class="col">
+    <div class="cap">5. Blå, samme grep<span>Til carousel sammen med figurannonsene.</span></div>
+    <div class="frame"><div class="scaler"><div class="ad p1" style="background:#0071e3;background-image:radial-gradient(120% 92% at 50% 22%,#2181f0 0%,#0071e3 44%,#005cc0 100%)">
+      <div class="top"></div>
+      <div class="names" style="color:#fff">Adobe. Figma.<br>Canva. Notion.<br>ChatGPT.<br><span class="pay" style="color:#9ec5ff">Hver kvittering, arkivert.</span></div>
+      <div class="sub" style="color:rgba(255,255,255,.78)">Orden henter kvitteringene fra hele verktøykassa di, automatisk.</div>
+      <div class="mark" style="color:#fff">Orden<i style="color:rgba(255,255,255,.5)">.</i></div>
+    </div></div></div>
+  </div>
+</div>

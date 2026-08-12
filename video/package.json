@@ -1,0 +1,16 @@
+{
+  "name": "orden-annonser-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Stack ut/stack-5s.mp4",
+    "render7": "remotion render Stack ut/stack-7s.mp4 --props='{\"variant\":\"lang\"}'"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.509",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.509"
+  }
+}

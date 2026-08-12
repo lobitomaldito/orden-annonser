@@ -1,0 +1,63 @@
+Fonter: se MANIFEST.md for hvilken familie som har hvilken lisens.
+Alle filer er lastet ned én gang og hostes lokalt, slik at ferdige
+sider aldri gjør kall til tredjepart i runtime.
+
+Biblioteket bruker to lisenser. Fullstendig lisenstekst ligger i
+lisenser/, og install.sh kopierer riktig fil per familie.
+
+
+1) ITF FREE FONT LICENSE (FFL) v1.0
+   Gjelder: alle Fontshare-familiene (Indian Type Foundry).
+   Kilde:   https://www.fontshare.com
+   Tekst:   lisenser/ITF-Free-Font-License.txt
+            https://www.fontshare.com/licenses/itf-ffl
+
+   Fra paragraf 01, Grant of License:
+   "You are hereby granted a non-exclusive, non-assignable,
+   non-transferrable, terminable license to access, download and use
+   the Font Software for your personal or commercial use for an
+   unlimited period of time for free of charge. You may use the font
+   Software in any media (including Print, Web, Mobile, Digital, Apps,
+   ePub, Broadcasting and OEM) at any scale, at any location worldwide."
+
+   Fontshare oppgir direktenedlasting som en av sine to offisielle
+   leveringsmåter, ved siden av API-et.
+
+
+2) SIL OPEN FONT LICENSE v1.1
+   Gjelder: de OFL-lisensierte familiene (Schibsted Grotesk, Familjen
+            Grotesk, Geist, Geist Mono, Space Grotesk, Archivo,
+            Bricolage Grotesque, JetBrains Mono, IBM Plex Sans,
+            IBM Plex Mono, Fraunces, Newsreader, Onest, Funnel Display,
+            Funnel Sans).
+   Kilde:   hentet fra prosjektenes egne repoer, se "source" i library.json
+   Tekst:   lisenser/OFL-1.1-<slug>.txt
+
+   Fri for kommersiell bruk, men merk to krav:
+
+   - Lisensteksten MÅ følge med når fonten distribueres, også når den
+     bare ligger som woff2 på en nettside. Derfor kopieres den inn i
+     assets/fonts/ automatisk. Ikke fjern den.
+   - Fontfilene kan ikke selges for seg selv, og et modifisert derivat
+     kan ikke bruke det reserverte navnet (f.eks. "IBM Plex").
+
+   Hver familie har sin egen opphavsrettslinje øverst i sin lisensfil.
+
+
+Ingen av fontene her lastes fra Google Fonts eller andre CDN-er i
+runtime. Filene er hentet ned fra kildene over og sjekket inn lokalt.
+
+
+3) DEMO-ONLY (Tempting, Vanguard CF, GC Epic Pro, Balboa)
+   IKKE en av de to lisensene over. Disse fire ligger i biblioteket
+   utelukkende til bruk i egne demoer/pitcher som ikke selges eller
+   leveres til en kunde. De må ALDRI havne på en side som er betalt for,
+   levert til, eller driftes videre for en kunde, før kunden selv har
+   kjøpt en kommersiell lisens.
+
+   Tekst og kjøpslenke: lisenser/DEMO-ONLY-<slug>.txt
+   Merket "demoOnly": true i library.json.
+
+   Tre av de fire (Tempting, Vanguard CF, GC Epic Pro) mangler også
+   æ ø å Æ Ø Å é É i tegnsettet. Bruk dem kun til korte, ikke-norske
+   display-ord. Balboa har full norsk dekning.
